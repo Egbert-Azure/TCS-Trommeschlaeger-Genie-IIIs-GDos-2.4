@@ -17,3 +17,5 @@ HDV/
 
 # Emulator session logs from boot_gdos24_omti.command - transient, regenerated each run.
 logs/
+# local link to the emulator build (sdltrs-MultiHDC/build/sdl2trs)
+sdl2trs
