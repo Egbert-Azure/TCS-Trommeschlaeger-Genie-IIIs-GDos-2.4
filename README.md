@@ -21,7 +21,7 @@ Two things are deliberately out of scope, because both have their own homes:
 | [TCS-Trommeschlaeger-Genie-IIIs-CalvaDOS](https://github.com/Egbert-Azure/TCS-Trommeschlaeger-Genie-IIIs-CalvaDOS) | Reconstruction of Sopp's 1986 OMTI hard-disk boot support |
 | [sdltrs-MultiHDC](https://github.com/Egbert-Azure/sdltrs-MultiHDC) | Emulator with OMTI 5527, WD1000/1010 and Xebec S1410 support |
 | [trsextract](https://github.com/Egbert-Azure/trsextract) | Extraction tool for the `.dmk` images here |
-| [GenieIIIs](https://github.com/Egbert-Azure/GenieIIIs) (archived) | Original master archive these disks and ROMs came from |
+| GenieIIIs (archived, no longer online) | Original master archive these disks and ROMs came from |
 
 Treat these as one project. Material is placed in whichever repo owns it and linked from the others rather than duplicated.
 
